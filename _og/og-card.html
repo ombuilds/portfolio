@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OG card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  .og{
+    position:relative; width:1200px; height:630px; overflow:hidden;
+    background:
+      radial-gradient(760px 460px at 18% -14%, rgba(185,165,247,.62), rgba(185,165,247,0) 64%),
+      radial-gradient(620px 400px at 92% -6%, rgba(150,180,255,.42), rgba(150,180,255,0) 62%),
+      #FBFAF9;
+    font-family:"Inter",system-ui,sans-serif;
+  }
+  .og::before{
+    content:""; position:absolute; inset:0;
+    background-image:
+      linear-gradient(to right, rgba(21,19,26,.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(21,19,26,.05) 1px, transparent 1px);
+    background-size:28px 28px;
+    -webkit-mask-image:linear-gradient(to bottom,#000,rgba(0,0,0,.35) 60%,transparent 92%);
+            mask-image:linear-gradient(to bottom,#000,rgba(0,0,0,.35) 60%,transparent 92%);
+  }
+  .inner{position:relative; z-index:1; padding:56px 64px; height:100%; display:flex; flex-direction:column}
+  .top{display:flex; align-items:center; justify-content:space-between}
+  .brand{font-family:"Instrument Serif",Georgia,serif; font-size:26px; color:#15131A; letter-spacing:-.01em}
+  .eyebrow{display:flex; align-items:center; gap:10px; font-family:"JetBrains Mono",monospace;
+    font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:#6E6979}
+  .dot{width:8px;height:8px;border-radius:50%;background:#2B4EFF;box-shadow:0 0 0 5px rgba(43,78,255,.12)}
+  h1{
+    margin:64px 0 0;
+    max-width:9.6em;
+    font-family:"Instrument Serif",Georgia,serif; font-weight:400;
+    font-size:82px; line-height:1.0; letter-spacing:-.018em; color:#15131A;
+  }
+  h1 em{font-style:italic}
+
+  .rail{
+    position:absolute; right:64px; top:186px; width:286px;
+  }
+  .rail-k{
+    font-family:"JetBrains Mono",monospace; font-size:10px; letter-spacing:.18em;
+    text-transform:uppercase; color:#9A94A5; padding-bottom:10px;
+  }
+  .rail-row{
+    display:flex; align-items:baseline; justify-content:space-between; gap:14px;
+    padding:13px 0; border-top:1px solid rgba(21,19,26,.1);
+  }
+  .rail-row:last-child{ border-bottom:1px solid rgba(21,19,26,.1); }
+  .rail-n{font-size:14.5px; color:#15131A; font-weight:500; letter-spacing:-.01em}
+  .rail-d{font-family:"JetBrains Mono",monospace; font-size:9.5px; letter-spacing:.06em;
+    text-transform:uppercase; color:#6E6979; white-space:nowrap}
+  .rail-row.is-live .rail-d{color:#2438A8}
+  .rail-row.is-live .rail-n::before{
+    content:""; display:inline-block; width:5px; height:5px; margin-right:8px;
+    border-radius:50%; background:#2B4EFF; box-shadow:0 0 0 3px rgba(43,78,255,.12);
+    vertical-align:middle; transform:translateY(-1px);
+  }
+  .bottom{margin-top:auto; display:flex; align-items:flex-end; justify-content:space-between; gap:24px;
+    border-top:1px solid rgba(21,19,26,.12); padding-top:20px}
+  .meta{font-family:"JetBrains Mono",monospace; font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; color:#6E6979; line-height:1.9}
+  .meta b{color:#15131A; font-weight:400}
+  .pill{display:inline-flex; align-items:center; gap:9px; padding:11px 18px; border-radius:999px;
+    background:linear-gradient(180deg,#2E2A3B,#17131F 55%,#0C0911); color:#F7F5FB;
+    font-size:13px; border:1px solid #0A0810;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.2), 0 12px 26px -14px rgba(20,16,40,.7)}
+  .pill span{opacity:.6; font-family:"JetBrains Mono",monospace; font-size:10px}
+</style>
+</head>
+<body>
+  <div class="og">
+    <div class="inner">
+      <div class="top">
+        <span class="brand">Om Ingle</span>
+        <span class="eyebrow"><span class="dot"></span>Software engineer · 2026</span>
+      </div>
+
+      <h1>I build backends<br>that hold up, and<br><em>AI that ships.</em></h1>
+
+      <div class="rail">
+        <div class="rail-k">Selected work</div>
+        <div class="rail-row is-live">
+          <span class="rail-n">NexQuery</span>
+          <span class="rail-d">NL → SQL</span>
+        </div>
+        <div class="rail-row">
+          <span class="rail-n">AgriConnect</span>
+          <span class="rail-d">RAG advisory</span>
+        </div>
+        <div class="rail-row">
+          <span class="rail-n">LeetCode</span>
+          <span class="rail-d">250+ solved</span>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <div class="meta">
+          <b>Node · Express · MySQL · MongoDB</b><br>
+          Maharashtra, India — open to relocation
+        </div>
+        <span class="pill">Open to work <span>2026</span></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Om Ingle — Software Engineer</title>
+<meta name="description" content="Software engineer building backend APIs and GenAI tools. Node.js, Express, MySQL, MongoDB, Gemini. B.Tech IT 2026, open to relocation." />
+<meta name="theme-color" content="#FBFAF9" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Om Ingle — Software Engineer" />
+<meta property="og:description" content="I build backends that hold up, and AI that ships." />
+<meta property="og:site_name" content="Om Ingle" />
+<meta property="og:image" content="assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Om Ingle — I build backends that hold up, and AI that ships." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Om Ingle — Software Engineer" />
+<meta name="twitter:description" content="I build backends that hold up, and AI that ships." />
+<meta name="twitter:image" content="assets/og.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Om Ingle",
+  "jobTitle": "Software Engineer",
+  "email": "mailto:omingle007@gmail.com",
+  "description": "Backend and GenAI engineer. B.Tech Information Technology, 2026.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded"
+  },
+  "knowsAbout": ["Node.js", "Express", "MySQL", "MongoDB", "Gemini API", "REST APIs"],
+  "sameAs": ["https://github.com/ombuilds", "https://www.linkedin.com/in/omingle007"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;450;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.classList.add("js");
+    // First visit opens in light; only an explicit saved choice turns on dark.
+    var mode = "light";
+    try {
+      if (localStorage.getItem("om-theme") === "dark") mode = "dark";
+    } catch (e) {}
+    root.setAttribute("data-theme", mode);
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.setAttribute("content", mode === "dark" ? "#131312" : "#FBFAF9");
+  })();
+  // If main.js never finishes, reveal everything after 3s instead of leaving a blank page.
+  window.setTimeout(function () {
+    if (window.__omReady) return;
+    document.body.classList.add("is-ready");
+    var els = document.querySelectorAll("[data-reveal]");
+    for (var i = 0; i < els.length; i++) els[i].classList.add("is-in");
+  }, 3000);
+</script>
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<a class="skip" href="#top">Skip to content</a>
+
+<div class="paper" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <nav class="seg" aria-label="Sections">
+      <a class="seg-item is-active" href="#work" data-spy="work"><span class="seg-dot"></span>Work</a>
+      <a class="seg-item" href="#story" data-spy="story"><span class="seg-dot"></span>Story</a>
+    </nav>
+
+    <a class="wordmark" href="#top" aria-label="Om Ingle, home">Om Ingle</a>
+
+    <div class="nav-cta">
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark theme" title="Switch to dark theme">
+        <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn btn-glass btn-sm" href="assets/Om-Ingle-Resume.pdf" download>
+        Resume <span class="arw">↓</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+        <p class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to work <span class="sep">/</span> 2026 graduate
+        </p>
+
+        <h1 class="hero-title">
+          <span class="hl"><span>I build backends</span></span>
+          <span class="hl"><span>that hold up, and</span></span>
+          <span class="hl"><span><em>AI that ships.</em></span></span>
+        </h1>
+
+        <p class="hero-sub">
+          Node, Express and MySQL on the back; Gemini and careful prompt design on the front.
+          Two tools shipped end to end — auth, validation, and all the failure modes in between.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#work">See the work <span class="arw">↓</span></a>
+          <a class="btn btn-glass" href="mailto:omingle007@gmail.com">Email me</a>
+        </div>
+
+        <p class="hero-note mono">
+          Bachelor of Technology in Information Technology from SGGSIE&amp;T
+        </p>
+      </div>
+
+      <aside class="hero-meta" aria-label="Quick facts">
+        <div class="meta-row">
+          <span class="meta-k">Status</span>
+          <span class="meta-v">Open to work</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-k">Based</span>
+          <span class="meta-v">Mumbai, Maharashtra, IN</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-k">Relocate</span>
+          <span class="meta-v">Yes</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-k">Focus</span>
+          <span class="meta-v">Software Development, Full Stack, Backend · GenAI</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="wrap hero-foot">
+      <span class="mono scroll-cue">Scroll <span class="cue-line" aria-hidden="true"></span></span>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">01 — Selected work</p>
+        <h2 class="section-title" data-reveal>Two things I built,<br /><em>and what they taught me.</em></h2>
+      </div>
+
+      <div class="work-grid">
+        <div class="work-col">
+
+          <!-- NexQuery -->
+          <article class="card card-lg" data-reveal>
+            <div class="card-visual visual-nex">
+              <div class="chips">
+                <span class="chip chip-dark">NexQuery</span>
+                <span class="chip chip-dark">Node.js</span>
+                <span class="chip chip-dark">GenAI</span>
+              </div>
+
+              <div class="demo nex-demo" aria-hidden="true">
+                <div class="nex-ask">
+                  <span class="demo-label">Ask</span>
+                  <p>Which products sold the most in Q3?</p>
+                </div>
+
+                <div class="nex-sql">
+                  <div class="sql-head">
+                    <span class="sql-dots"><i></i><i></i><i></i></span>
+                    <span class="sql-name">generated.sql</span>
+                    <span class="sql-badge">read-only ✓</span>
+                  </div>
+                  <pre><code><span class="kw">SELECT</span> name, <span class="fn">SUM</span>(qty) <span class="kw">AS</span> sold
+<span class="kw">FROM</span> order_items
+<span class="kw">GROUP BY</span> name
+<span class="kw">ORDER BY</span> sold <span class="kw">DESC</span>
+<span class="kw">LIMIT</span> 50;</code></pre>
+                </div>
+
+                <div class="nex-rows">
+                  <div class="nex-row"><span>Linen shirt</span><i style="--w:92%"></i><b>412</b></div>
+                  <div class="nex-row"><span>Canvas tote</span><i style="--w:63%"></i><b>283</b></div>
+                  <div class="nex-row"><span>Wool scarf</span><i style="--w:41%"></i><b>184</b></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-head">
+                <h3>NexQuery</h3>
+                <span class="year mono">2025</span>
+              </div>
+              <p class="card-sub">English in, safe SQL out.</p>
+              <ul class="card-points">
+                <li>Turns plain-English questions into SQL with Gemini, then runs them against MySQL.</li>
+                <li>A read-only guard allows only <code>SELECT</code> and enforces row limits, so nothing can mutate or delete data.</li>
+                <li>JWT auth, bcrypt hashing and Zod validation; query history in MongoDB, every endpoint tested in Postman.</li>
+              </ul>
+              <div class="card-links">
+                <a class="link" href="https://nexquery-alpha.vercel.app" target="_blank" rel="noreferrer">Live demo <span class="arw">↗</span></a>
+                <a class="link link-muted" href="https://github.com/ombuilds/NexQuery" target="_blank" rel="noreferrer">Source <span class="arw">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="work-col">
+
+          <!-- AgriConnect -->
+          <article class="card" data-reveal>
+            <div class="card-visual visual-agri">
+              <div class="chips">
+                <span class="chip chip-dark">AgriConnect</span>
+                <span class="chip chip-dark">Gemini</span>
+                <span class="chip chip-dark">Python</span>
+              </div>
+
+              <div class="demo agri-demo" aria-hidden="true">
+                <div class="chat">
+                  <div class="bubble bubble-user">My tomato leaves have white spots. What should I do?</div>
+                  <div class="bubble bubble-bot">
+                    <span class="bot-mark">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-6 3-10 8-11-1 7-4 10-8 11Z"/><path d="M12 21c0-5-2.5-8-7-9 1 5.5 3.5 8 7 9Z"/><path d="M12 21v-4"/></svg>
+                    </span>
+                    <span>Likely early blight. Remove the affected leaves, water at the base rather than the foliage, and give the plants more air.</span>
+                  </div>
+                  <div class="chat-tags">
+                    <span>crop care</span><span>irrigation</span><span>pests</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div class="card-head">
+                <h3>AgriConnect</h3>
+                <span class="year mono">2025</span>
+              </div>
+              <p class="card-sub">A farming assistant that stays on topic.</p>
+              <ul class="card-points">
+                <li>Gemini-powered chat on crops, irrigation, pests and fertiliser, with prompt templates tuned per topic.</li>
+                <li>Streamlit interface with session history, input validation and graceful fallbacks when the model fails.</li>
+              </ul>
+              <div class="card-links">
+                <a class="link" href="https://github.com/OmIngle007/AgriConnect" target="_blank" rel="noreferrer">Source <span class="arw">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- In progress -->
+          <article class="card card-ghost" data-reveal>
+            <div class="ghost-orb" aria-hidden="true"></div>
+            <span class="label label-quiet">03 — In progress</span>
+            <h3 class="ghost-title">Retrieval,<br /><em>but honest.</em></h3>
+            <p class="ghost-copy">A retrieval layer that keeps model answers grounded in the source. Writing it up soon.</p>
+            <span class="ghost-note mono">No repo yet — ask me about it</span>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STUDY 01 ============ -->
+  <section class="study" aria-labelledby="study-cap">
+    <figure class="study-frame">
+      <img src="assets/img/study-01.webp" alt="Students in dark blazers standing on their desks in a classroom, facing their teacher." width="1600" height="960" loading="lazy" decoding="async" />
+      <figcaption class="study-cap" id="study-cap">
+        <span class="mono">Study 01 — Oh captain, my captain</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ TOOLKIT ============ -->
+  <section class="section section-tight" id="toolkit">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">02 — Toolkit</p>
+        <h2 class="section-title" data-reveal>What I reach for<br /><em>when something has to work.</em></h2>
+      </div>
+
+      <div class="skills" data-reveal>
+        <div class="skill-row">
+          <span class="skill-key">Languages</span>
+          <div class="skill-items">
+            <span class="chip"><img class="ico" src="assets/logos/java.svg" alt="" width="15" height="15" />Java</span>
+            <span class="chip"><img class="ico" src="assets/logos/javascript.svg" alt="" width="15" height="15" />JavaScript</span>
+            <span class="chip"><img class="ico" src="assets/logos/python.svg" alt="" width="15" height="15" />Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">C</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-key">Backend</span>
+          <div class="skill-items">
+            <span class="chip"><img class="ico" src="assets/logos/node.svg" alt="" width="15" height="15" />Node.js</span>
+            <span class="chip"><img class="ico" src="assets/logos/express.svg" alt="" width="15" height="15" />Express</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip"><img class="ico" src="assets/logos/jwt.svg" alt="" width="15" height="15" />JWT</span>
+            <span class="chip"><img class="ico" src="assets/logos/zod.svg" alt="" width="15" height="15" />Zod</span>
+            <span class="chip">Middleware</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-key">Data</span>
+          <div class="skill-items">
+            <span class="chip">MySQL</span>
+            <span class="chip"><img class="ico" src="assets/logos/mongodb.svg" alt="" width="15" height="15" />MongoDB</span>
+            <span class="chip"><img class="ico" src="assets/logos/mongoose.svg" alt="" width="15" height="15" />Mongoose</span>
+            <span class="chip">Schema design</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-key">GenAI</span>
+          <div class="skill-items">
+            <span class="chip"><img class="ico" src="assets/logos/gemini.svg" alt="" width="15" height="15" />Gemini API</span>
+            <span class="chip">Prompt engineering</span>
+            <span class="chip">Guardrails</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-key">Frontend</span>
+          <div class="skill-items">
+            <span class="chip"><img class="ico" src="assets/logos/html.svg" alt="" width="15" height="15" />HTML</span>
+            <span class="chip"><img class="ico" src="assets/logos/css.svg" alt="" width="15" height="15" />CSS</span>
+            <span class="chip">Responsive design</span>
+            <span class="chip"><img class="ico" src="assets/logos/streamlit.svg" alt="" width="15" height="15" />Streamlit</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-key">Tools</span>
+          <div class="skill-items">
+            <span class="chip"><img class="ico" src="assets/logos/git.svg" alt="" width="15" height="15" />Git</span>
+            <span class="chip"><img class="ico" src="assets/logos/github.svg" alt="" width="15" height="15" />GitHub</span>
+            <span class="chip"><img class="ico" src="assets/logos/postman.svg" alt="" width="15" height="15" />Postman</span>
+            <span class="chip"><img class="ico" src="assets/logos/vscode.svg" alt="" width="15" height="15" />VS Code</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">03 — Story</p>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-main">
+          <div class="monogram" data-reveal aria-hidden="true"><span>OI</span></div>
+
+          <h2 class="story-lead" data-reveal>
+            I like the part where a messy requirement becomes a schema, an endpoint,
+            and a test that proves it works.
+          </h2>
+
+          <div class="bio" data-reveal>
+            <p>
+              I'm Om, a software engineer from Maharashtra finishing a B.Tech in Information
+              Technology at SGGSIE&amp;T, Nanded. Most of what I've built sits between a model and a
+              database — turning English into SQL safely, turning Gemini into a farming assistant
+              that doesn't wander off.
+            </p>
+            <p>
+              I care about the unglamorous half: input validation, auth, read-only guards, and what
+              happens when the model returns nonsense. That's usually where a demo becomes a product.
+            </p>
+          </div>
+
+          <div class="timeline" data-reveal>
+            <div class="tl-row">
+              <span class="tl-year mono">2022 — 2026</span>
+              <div class="tl-body">
+                <h4>B.Tech, Information Technology</h4>
+                <p>Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded</p>
+                <span class="tl-meta mono">CGPA 7.27 / 10</span>
+              </div>
+            </div>
+            <div class="tl-row">
+              <span class="tl-year mono">2019 — 2021</span>
+              <div class="tl-body">
+                <h4>Class XII, Science</h4>
+                <p>Dr. Balasaheb Mhatre Junior College, Badlapur, Thane</p>
+                <span class="tl-meta mono">82.50%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="story-side">
+          <p class="label label-quiet">Signals</p>
+
+          <div class="signals" data-reveal>
+            <div class="signal">
+              <span class="signal-num">250<span class="plus">+</span></span>
+              <span class="signal-txt">LeetCode problems solved in Java</span>
+            </div>
+            <div class="signal">
+              <span class="signal-num">02</span>
+              <span class="signal-txt">GenAI projects built and shipped end to end</span>
+            </div>
+            <div class="signal">
+              <span class="signal-num">2024</span>
+              <span class="signal-txt">Assistant Site Manager, PRAGYAA technical fest</span>
+            </div>
+          </div>
+
+          <div class="aside-card" data-reveal>
+            <p class="aside-k mono">Also</p>
+            <p class="aside-copy">Bhaskaracharya Mathematics Club — organised technical events and seminars with faculty and student teams.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-main">
+        <p class="label">04 — Contact</p>
+
+        <h2 class="contact-title" data-reveal>Have a role, a project,<br /><em>or a hard query?</em></h2>
+
+        <div class="contact-actions" data-reveal>
+          <button class="btn btn-dark btn-lg copy-btn" type="button" data-copy="omingle007@gmail.com" aria-label="Copy email address omingle007 at gmail dot com">
+            <span class="copy-text">omingle007@gmail.com</span>
+            <span class="copy-hint mono">Copy</span>
+          </button>
+          <a class="btn btn-glass btn-lg" href="mailto:omingle007@gmail.com">Open mail <span class="arw">↗</span></a>
+        </div>
+      </div>
+
+      <figure class="contact-figure" data-reveal>
+        <img src="assets/img/contact-saul.webp" alt="Jimmy McGill grinning and pointing at the camera in a yellow office." width="900" height="900" loading="lazy" decoding="async" />
+      </figure>
+
+      <div class="socials" data-reveal>
+        <a class="social" href="https://github.com/ombuilds" target="_blank" rel="noreferrer">
+          <span class="social-name"><svg class="social-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.2 4.8 18.2 5 18.2 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg>GitHub <span class="arw">↗</span></span><span class="social-handle mono">/ombuilds</span>
+        </a>
+        <a class="social" href="https://www.linkedin.com/in/omingle007" target="_blank" rel="noreferrer">
+          <span class="social-name"><svg class="social-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn <span class="arw">↗</span></span><span class="social-handle mono">/in/omingle007</span>
+        </a>
+        <a class="social" href="assets/Om-Ingle-Resume.pdf" download>
+          <span class="social-name">Resume <span class="arw">↓</span></span><span class="social-handle mono">PDF, one page</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="mono">© <span id="year">2026</span> Om Ingle</span>
+    <span class="mono">Maharashtra, IN — <span id="clock">--:--</span> IST</span>
+  </div>
+  <div class="footer-art" aria-hidden="true">
+    <img src="assets/img/footer-starry.webp" alt="" width="1600" height="437" loading="lazy" decoding="async" />
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
