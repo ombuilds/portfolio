@@ -32,9 +32,23 @@ Then open <http://localhost:8000>. Opening `index.html` directly with a double-c
 works; fonts are fetched from Google Fonts, so an internet connection is needed for the
 intended typography (the stack falls back to Georgia/system sans offline).
 
-## Deploy to GitHub Pages
+## Deploy
 
-The site is already portable — every path is relative.
+The site is live at <https://om-ingle.vercel.app/> on Vercel, served straight from the
+`main` branch of <https://github.com/ombuilds/portfolio>. There is no build step and no
+environment configuration — `index.html` and `assets/` are published as-is. Pushing to
+`main` triggers a redeploy when the repo is connected in the Vercel project; otherwise:
+
+```bash
+npx vercel --prod
+```
+
+### Vercel setup
+
+Import the repo at <https://vercel.com/new> with the framework preset *Other*, no build
+command and `.` as the output directory.
+
+### GitHub Pages (alternative)
 
 **Option A — user site (`ombuilds.github.io`)**
 
@@ -51,15 +65,17 @@ Push to any repo, enable Pages the same way, and the site is served from
 
 A custom domain (e.g. `omingle.dev`) can be added under Settings → Pages → Custom domain.
 
-### After you know the final URL
+### Open Graph and canonical URL
 
-`index.html` uses relative Open Graph URLs (`assets/og.png`). Some social platforms want
-absolute ones. Once the domain is live, replace the four image/URL values in `<head>`:
+`<head>` already uses absolute URLs for the canonical link, `og:url`, `og:image` and
+`twitter:image`, all pointing at `https://om-ingle.vercel.app/`. If the domain changes,
+update those four values (and the two `:alt` strings stay as they are):
 
 ```html
-<meta property="og:url" content="https://your-domain/">
-<meta property="og:image" content="https://your-domain/assets/og.png">
-<meta name="twitter:image" content="https://your-domain/assets/og.png">
+<link rel="canonical" href="https://om-ingle.vercel.app/">
+<meta property="og:url" content="https://om-ingle.vercel.app/">
+<meta property="og:image" content="https://om-ingle.vercel.app/assets/og.png">
+<meta name="twitter:image" content="https://om-ingle.vercel.app/assets/og.png">
 ```
 
 ## Editing content
