@@ -1,8 +1,10 @@
 # Om Ingle — portfolio
 
 A single-page portfolio, hand-written in HTML, CSS and vanilla JS. No build step, no
-dependencies, no framework. Paper-white canvas, a lilac/blue wash, a giant serif hero, a
-two-column work grid, and a monochrome graphite/bone dark theme.
+dependencies, no framework. Paper-white canvas, a lilac/blue wash, a giant serif hero, two
+full-width project cards led by real app screenshots, and a monochrome graphite/bone dark theme.
+The content follows the résumé: NexQuery and ZeroClash, the same toolkit rows, education and
+achievements.
 
 ```
 portfolio/
@@ -13,8 +15,8 @@ portfolio/
 │  ├─ favicon.svg
 │  ├─ og.png                     # 1200×630 social card
 │  ├─ Om-Ingle-Resume.pdf
-│  ├─ img/                       # compressed WebP stills (study band, contact, footer)
-│  └─ logos/                     # tech icons used in the toolkit
+│  ├─ img/                       # compressed WebP stills + project screenshots
+│  └─ logos/                     # single-colour tech icons (toolkit + project stacks)
 ├─ _og/og-card.html              # source for og.png
 ├─ .nojekyll
 └─ README.md
@@ -85,7 +87,7 @@ Everything is in `index.html`, in the order it appears:
 | Block | Where |
 | --- | --- |
 | Hero headline / subcopy / quick facts | `<section class="hero">` |
-| Projects, links, in-progress tile | `<section id="work">` |
+| Project cards, screenshots, stack chips, links | `<section id="work">` |
 | Skills rows | `<section id="toolkit">` |
 | Bio, education timeline, signals | `<section id="story">` |
 | Email, socials | `<section id="contact">` |
@@ -103,11 +105,18 @@ status dot, link hovers and chip borders, so no hue survives except the photogra
 
 The images live in `assets/img/` and are already cropped and compressed:
 
-| File | Used for | Source crop |
+| File | Used for | Source |
 | --- | --- | --- |
+| `work-nexquery.webp` | NexQuery card screenshot (16:10) | live NexQuery dashboard: question → generated SQL → read-only check → results |
+| `work-zeroclash.webp` | ZeroClash card screenshot (16:10) | live ZeroClash booking page with a selected 2:00 pm slot |
 | `study-01.webp` | full-bleed "Study 01" band | *Dead Poets Society* still, bottom trimmed to 5:3 |
 | `contact-saul.webp` | square contact portrait | *Better Call Saul* still, centre-right square |
 | `footer-starry.webp` | footer strip | *The Starry Night*, top 700px of the painting |
+
+The two project screenshots were captured from the live apps at 2000×1400, cropped to 16:10
+and saved as 1600×1000 WebP. They sit in a CSS browser frame on a lilac/blue stage (charcoal in
+dark mode). NexQuery's UI is dark and ZeroClash's is light, so the frame stays a neutral
+charcoal in both themes.
 
 To swap the resume, replace `assets/Om-Ingle-Resume.pdf` (keep the filename, or update the
 two links in the nav and contact section).
@@ -128,11 +137,14 @@ theme. `<meta name="theme-color">` updates with the theme.
 - Type: **Instrument Serif** for display, **Inter** for body, **JetBrains Mono** for labels.
 - Motion: hero line reveals, scroll-triggered fades, a pointer-follow glow, and a live IST
   clock. All of it is disabled under `prefers-reduced-motion: reduce`.
-- The project visuals are hand-built CSS interface mockups, so they stay sharp at any size and
-  add no image weight. The toolkit icons are monochrome SVGs, inverted for the dark theme.
+- The project cards use real screenshots of the live apps (about 55–65 KB each) inside a slim
+  browser frame that shows the live URL. The toolkit and stack icons are monochrome SVGs,
+  inverted for the dark theme.
+- The ZeroClash live demo runs on Render's free tier, so the card carries a small
+  "wakes in ~30 s" note for the first visit after it sleeps.
 - Photography: the two film stills are studio frames used as personal references — fine for a
   portfolio, but not licensed for commercial use. *The Starry Night* (1889) is public domain.
-- Accessibility: skip link, visible focus rings, semantic headings, `aria-hidden` on
-  decorative demos, `aria-pressed` on the theme toggle, and AA-contrast body text in both
-  themes.
+- Accessibility: skip link, visible focus rings, semantic headings, descriptive alt text on
+  project screenshots, `aria-hidden` on decorative browser chrome, `aria-pressed` on the theme
+  toggle, and AA-contrast body text in both themes.
 - No analytics, no cookies, no third-party JavaScript.

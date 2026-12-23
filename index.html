@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Om Ingle — Software Engineer</title>
-<meta name="description" content="Software engineer building backend APIs and GenAI tools. Node.js, Express, MySQL, MongoDB, Gemini. B.Tech IT 2026, open to relocation." />
+<meta name="description" content="Software engineer (fresher, 2026) in Mumbai building full-stack apps and GenAI tools with Node.js, TypeScript, React, MySQL and MongoDB. Open to entry-level roles." />
 <meta name="theme-color" content="#FBFAF9" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -33,14 +33,14 @@
   "name": "Om Ingle",
   "jobTitle": "Software Engineer",
   "email": "mailto:omingle007@gmail.com",
-  "description": "Backend and GenAI engineer. B.Tech Information Technology, 2026.",
+  "description": "Software engineer (fresher, 2026) in Mumbai. B.Tech Information Technology graduate building full-stack web apps and GenAI tools with Node.js, TypeScript, React, MySQL and MongoDB.",
   "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN" },
   "alumniOf": {
     "@type": "CollegeOrUniversity",
     "name": "Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded"
   },
-  "knowsAbout": ["Node.js", "Express", "MySQL", "MongoDB", "Gemini API", "REST APIs"],
-  "sameAs": ["https://github.com/ombuilds", "https://www.linkedin.com/in/omingle007"]
+  "knowsAbout": ["Java", "JavaScript", "TypeScript", "SQL", "Node.js", "Express.js", "React", "RESTful APIs", "JWT Authentication", "Zod", "MySQL", "MongoDB", "Mongoose", "Google Gemini API", "Prompt Engineering"],
+  "sameAs": ["https://github.com/ombuilds", "https://www.linkedin.com/in/omingle007", "https://leetcode.com/u/omingle007/"]
 }
 </script>
 
@@ -117,8 +117,8 @@
         </h1>
 
         <p class="hero-sub">
-          Node, Express and MySQL on the back; Gemini and careful prompt design on the front.
-          Two tools shipped end to end — auth, validation, and all the failure modes in between.
+          A 2026 IT graduate building full-stack apps and GenAI tools — Node.js, TypeScript,
+          Express, React, MySQL and MongoDB — with auth, validation and the failure modes in between.
         </p>
 
         <div class="hero-actions">
@@ -127,14 +127,14 @@
         </div>
 
         <p class="hero-note mono">
-          Bachelor of Technology in Information Technology from SGGSIE&amp;T
+          B.Tech in Information Technology, SGGSIE&amp;T Nanded — Class of 2026
         </p>
       </div>
 
       <aside class="hero-meta" aria-label="Quick facts">
         <div class="meta-row">
           <span class="meta-k">Status</span>
-          <span class="meta-v">Open to work</span>
+          <span class="meta-v">Open to work — entry level</span>
         </div>
         <div class="meta-row">
           <span class="meta-k">Based</span>
@@ -146,7 +146,7 @@
         </div>
         <div class="meta-row">
           <span class="meta-k">Focus</span>
-          <span class="meta-v">Software Development, Full Stack, Backend · GenAI</span>
+          <span class="meta-v">Software Engineer / Developer — Full Stack, Backend · GenAI</span>
         </div>
       </aside>
     </div>
@@ -164,118 +164,109 @@
         <h2 class="section-title" data-reveal>Two things I built,<br /><em>and what they taught me.</em></h2>
       </div>
 
-      <div class="work-grid">
-        <div class="work-col">
-
-          <!-- NexQuery -->
-          <article class="card card-lg" data-reveal>
-            <div class="card-visual visual-nex">
-              <div class="chips">
-                <span class="chip chip-dark">NexQuery</span>
-                <span class="chip chip-dark">Node.js</span>
-                <span class="chip chip-dark">GenAI</span>
+      <div class="work-list">
+        <!-- NexQuery -->
+        <article class="card project" data-reveal>
+          <figure class="shot">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url mono">nexquery-alpha.vercel.app</span>
               </div>
-
-              <div class="demo nex-demo" aria-hidden="true">
-                <div class="nex-ask">
-                  <span class="demo-label">Ask</span>
-                  <p>Which products sold the most in Q3?</p>
-                </div>
-
-                <div class="nex-sql">
-                  <div class="sql-head">
-                    <span class="sql-dots"><i></i><i></i><i></i></span>
-                    <span class="sql-name">generated.sql</span>
-                    <span class="sql-badge">read-only ✓</span>
-                  </div>
-                  <pre><code><span class="kw">SELECT</span> name, <span class="fn">SUM</span>(qty) <span class="kw">AS</span> sold
-<span class="kw">FROM</span> order_items
-<span class="kw">GROUP BY</span> name
-<span class="kw">ORDER BY</span> sold <span class="kw">DESC</span>
-<span class="kw">LIMIT</span> 50;</code></pre>
-                </div>
-
-                <div class="nex-rows">
-                  <div class="nex-row"><span>Linen shirt</span><i style="--w:92%"></i><b>412</b></div>
-                  <div class="nex-row"><span>Canvas tote</span><i style="--w:63%"></i><b>283</b></div>
-                  <div class="nex-row"><span>Wool scarf</span><i style="--w:41%"></i><b>184</b></div>
-                </div>
-              </div>
+              <img src="assets/img/work-nexquery.webp" alt="NexQuery dashboard showing the question “Count orders by status.”, the generated SELECT query, the read-only validation checklist and a three-row results table." width="1600" height="1000" loading="lazy" decoding="async" />
             </div>
+          </figure>
 
-            <div class="card-body">
+          <div class="card-body project-body">
+            <div class="project-head">
               <div class="card-head">
                 <h3>NexQuery</h3>
-                <span class="year mono">2025</span>
+                <span class="year mono">2026</span>
               </div>
               <p class="card-sub">English in, safe SQL out.</p>
-              <ul class="card-points">
-                <li>Turns plain-English questions into SQL with Gemini, then runs them against MySQL.</li>
-                <li>A read-only guard allows only <code>SELECT</code> and enforces row limits, so nothing can mutate or delete data.</li>
-                <li>JWT auth, bcrypt hashing and Zod validation; query history in MongoDB, every endpoint tested in Postman.</li>
-              </ul>
+            </div>
+
+            <ul class="card-points">
+              <li>Turns plain-English questions into SQL with the Google Gemini API and runs them on MySQL, storing user accounts and query history in MongoDB.</li>
+              <li>REST APIs in Node.js and Express.js cover SQL generation, query validation, execution and query history.</li>
+              <li>A read-only safety layer allows only <code>SELECT</code> statements and enforces row limits, blocking queries that could modify or delete data.</li>
+              <li>Secured with JWT authentication, bcrypt password hashing and Zod request validation; all endpoints tested in Postman.</li>
+            </ul>
+
+            <div class="project-foot">
+              <div class="project-stack">
+                <span class="meta-k mono">Stack</span>
+                <div class="stack">
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/node.svg" alt="" width="13" height="13" />Node.js</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/express.svg" alt="" width="13" height="13" />Express</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/react.svg" alt="" width="13" height="13" />React</span>
+                  <span class="chip chip-sm">MySQL</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/mongodb.svg" alt="" width="13" height="13" />MongoDB</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/gemini.svg" alt="" width="13" height="13" />Gemini API</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/jwt.svg" alt="" width="13" height="13" />JWT</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/zod.svg" alt="" width="13" height="13" />Zod</span>
+                </div>
+              </div>
               <div class="card-links">
                 <a class="link" href="https://nexquery-alpha.vercel.app" target="_blank" rel="noreferrer">Live demo <span class="arw">↗</span></a>
                 <a class="link link-muted" href="https://github.com/ombuilds/NexQuery" target="_blank" rel="noreferrer">Source <span class="arw">↗</span></a>
               </div>
             </div>
-          </article>
+          </div>
+        </article>
 
-        </div>
-
-        <div class="work-col">
-
-          <!-- AgriConnect -->
-          <article class="card" data-reveal>
-            <div class="card-visual visual-agri">
-              <div class="chips">
-                <span class="chip chip-dark">AgriConnect</span>
-                <span class="chip chip-dark">Gemini</span>
-                <span class="chip chip-dark">Python</span>
+        <!-- ZeroClash -->
+        <article class="card project project-alt" data-reveal>
+          <figure class="shot">
+            <div class="browser">
+              <div class="browser-bar" aria-hidden="true">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url mono">zeroclash.onrender.com</span>
               </div>
+              <img src="assets/img/work-zeroclash.webp" alt="ZeroClash booking page for Dr. Meera Iyer with a two-week day picker, a 2:00 pm time slot selected and the Confirm booking panel." width="1600" height="1000" loading="lazy" decoding="async" />
+            </div>
+          </figure>
 
-              <div class="demo agri-demo" aria-hidden="true">
-                <div class="chat">
-                  <div class="bubble bubble-user">My tomato leaves have white spots. What should I do?</div>
-                  <div class="bubble bubble-bot">
-                    <span class="bot-mark">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-6 3-10 8-11-1 7-4 10-8 11Z"/><path d="M12 21c0-5-2.5-8-7-9 1 5.5 3.5 8 7 9Z"/><path d="M12 21v-4"/></svg>
-                    </span>
-                    <span>Likely early blight. Remove the affected leaves, water at the base rather than the foliage, and give the plants more air.</span>
-                  </div>
-                  <div class="chat-tags">
-                    <span>crop care</span><span>irrigation</span><span>pests</span>
-                  </div>
+          <div class="card-body project-body">
+            <div class="project-head">
+              <div class="card-head">
+                <h3>ZeroClash</h3>
+                <span class="year mono">2026</span>
+              </div>
+              <p class="card-sub">Appointments that hold their place.</p>
+            </div>
+
+            <ul class="card-points">
+              <li>Full-stack app with customer and provider roles: providers publish weekly availability, customers book, reschedule or cancel.</li>
+              <li>Prevented double bookings with a MongoDB partial unique index — when 5 simultaneous requests hit one slot, exactly 1 succeeds.</li>
+              <li>16 REST endpoints with role-based access, JWT in HttpOnly cookies, Zod validation, rate limiting and Swagger docs.</li>
+              <li>Generated time slots from each provider’s time zone, appointment length and buffer time, handling daylight-saving gaps.</li>
+              <li>Wrote 58 Jest and Supertest unit and integration tests covering authentication, booking rules and race conditions.</li>
+            </ul>
+
+            <div class="project-foot">
+              <div class="project-stack">
+                <span class="meta-k mono">Stack</span>
+                <div class="stack">
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/typescript.svg" alt="" width="13" height="13" />TypeScript</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/node.svg" alt="" width="13" height="13" />Node.js</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/express.svg" alt="" width="13" height="13" />Express</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/mongodb.svg" alt="" width="13" height="13" />MongoDB</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/mongoose.svg" alt="" width="13" height="13" />Mongoose</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/react.svg" alt="" width="13" height="13" />React</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/zod.svg" alt="" width="13" height="13" />Zod</span>
+                  <span class="chip chip-sm"><img class="ico" src="assets/logos/jwt.svg" alt="" width="13" height="13" />JWT</span>
+                  <span class="chip chip-sm">Jest</span>
                 </div>
               </div>
-            </div>
-
-            <div class="card-body">
-              <div class="card-head">
-                <h3>AgriConnect</h3>
-                <span class="year mono">2025</span>
-              </div>
-              <p class="card-sub">A farming assistant that stays on topic.</p>
-              <ul class="card-points">
-                <li>Gemini-powered chat on crops, irrigation, pests and fertiliser, with prompt templates tuned per topic.</li>
-                <li>Streamlit interface with session history, input validation and graceful fallbacks when the model fails.</li>
-              </ul>
               <div class="card-links">
-                <a class="link" href="https://github.com/OmIngle007/AgriConnect" target="_blank" rel="noreferrer">Source <span class="arw">↗</span></a>
+                <a class="link" href="https://zeroclash.onrender.com/" target="_blank" rel="noreferrer">Live demo <span class="arw">↗</span></a>
+                <a class="link link-muted" href="https://github.com/ombuilds/zeroclash" target="_blank" rel="noreferrer">Source <span class="arw">↗</span></a>
               </div>
+              <p class="live-note mono">Render free tier — wakes in ~30 s</p>
             </div>
-          </article>
-
-          <!-- In progress -->
-          <article class="card card-ghost" data-reveal>
-            <div class="ghost-orb" aria-hidden="true"></div>
-            <span class="label label-quiet">03 — In progress</span>
-            <h3 class="ghost-title">Retrieval,<br /><em>but honest.</em></h3>
-            <p class="ghost-copy">A retrieval layer that keeps model answers grounded in the source. Writing it up soon.</p>
-            <span class="ghost-note mono">No repo yet — ask me about it</span>
-          </article>
-
-        </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -304,46 +295,46 @@
           <div class="skill-items">
             <span class="chip"><img class="ico" src="assets/logos/java.svg" alt="" width="15" height="15" />Java</span>
             <span class="chip"><img class="ico" src="assets/logos/javascript.svg" alt="" width="15" height="15" />JavaScript</span>
-            <span class="chip"><img class="ico" src="assets/logos/python.svg" alt="" width="15" height="15" />Python</span>
+            <span class="chip"><img class="ico" src="assets/logos/typescript.svg" alt="" width="15" height="15" />TypeScript</span>
             <span class="chip">SQL</span>
-            <span class="chip">C</span>
           </div>
         </div>
         <div class="skill-row">
           <span class="skill-key">Backend</span>
           <div class="skill-items">
             <span class="chip"><img class="ico" src="assets/logos/node.svg" alt="" width="15" height="15" />Node.js</span>
-            <span class="chip"><img class="ico" src="assets/logos/express.svg" alt="" width="15" height="15" />Express</span>
-            <span class="chip">REST APIs</span>
-            <span class="chip"><img class="ico" src="assets/logos/jwt.svg" alt="" width="15" height="15" />JWT</span>
-            <span class="chip"><img class="ico" src="assets/logos/zod.svg" alt="" width="15" height="15" />Zod</span>
+            <span class="chip"><img class="ico" src="assets/logos/express.svg" alt="" width="15" height="15" />Express.js</span>
+            <span class="chip">RESTful APIs</span>
+            <span class="chip"><img class="ico" src="assets/logos/jwt.svg" alt="" width="15" height="15" />JWT Authentication</span>
             <span class="chip">Middleware</span>
+            <span class="chip"><img class="ico" src="assets/logos/zod.svg" alt="" width="15" height="15" />Zod</span>
           </div>
         </div>
         <div class="skill-row">
-          <span class="skill-key">Data</span>
+          <span class="skill-key">Databases</span>
           <div class="skill-items">
             <span class="chip">MySQL</span>
             <span class="chip"><img class="ico" src="assets/logos/mongodb.svg" alt="" width="15" height="15" />MongoDB</span>
             <span class="chip"><img class="ico" src="assets/logos/mongoose.svg" alt="" width="15" height="15" />Mongoose</span>
-            <span class="chip">Schema design</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <span class="skill-key">GenAI</span>
-          <div class="skill-items">
-            <span class="chip"><img class="ico" src="assets/logos/gemini.svg" alt="" width="15" height="15" />Gemini API</span>
-            <span class="chip">Prompt engineering</span>
-            <span class="chip">Guardrails</span>
+            <span class="chip">Database Design</span>
+            <span class="chip">CRUD Operations</span>
           </div>
         </div>
         <div class="skill-row">
           <span class="skill-key">Frontend</span>
           <div class="skill-items">
+            <span class="chip"><img class="ico" src="assets/logos/react.svg" alt="" width="15" height="15" />React</span>
             <span class="chip"><img class="ico" src="assets/logos/html.svg" alt="" width="15" height="15" />HTML</span>
             <span class="chip"><img class="ico" src="assets/logos/css.svg" alt="" width="15" height="15" />CSS</span>
-            <span class="chip">Responsive design</span>
-            <span class="chip"><img class="ico" src="assets/logos/streamlit.svg" alt="" width="15" height="15" />Streamlit</span>
+            <span class="chip"><img class="ico" src="assets/logos/javascript.svg" alt="" width="15" height="15" />JavaScript</span>
+            <span class="chip">Responsive Web Design</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-key">Generative AI</span>
+          <div class="skill-items">
+            <span class="chip"><img class="ico" src="assets/logos/gemini.svg" alt="" width="15" height="15" />Google Gemini API</span>
+            <span class="chip">Prompt Engineering</span>
           </div>
         </div>
         <div class="skill-row">
@@ -353,6 +344,18 @@
             <span class="chip"><img class="ico" src="assets/logos/github.svg" alt="" width="15" height="15" />GitHub</span>
             <span class="chip"><img class="ico" src="assets/logos/postman.svg" alt="" width="15" height="15" />Postman</span>
             <span class="chip"><img class="ico" src="assets/logos/vscode.svg" alt="" width="15" height="15" />VS Code</span>
+            <span class="chip"><img class="ico" src="assets/logos/render.svg" alt="" width="15" height="15" />Render</span>
+            <span class="chip"><img class="ico" src="assets/logos/vercel.svg" alt="" width="15" height="15" />Vercel</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-key">CS Fundamentals</span>
+          <div class="skill-items">
+            <span class="chip">Data Structures &amp; Algorithms</span>
+            <span class="chip">OOP</span>
+            <span class="chip">DBMS</span>
+            <span class="chip">Operating Systems</span>
+            <span class="chip">SDLC</span>
           </div>
         </div>
       </div>
@@ -377,14 +380,15 @@
 
           <div class="bio" data-reveal>
             <p>
-              I'm Om, a software engineer from Maharashtra finishing a B.Tech in Information
-              Technology at SGGSIE&amp;T, Nanded. Most of what I've built sits between a model and a
-              database — turning English into SQL safely, turning Gemini into a farming assistant
-              that doesn't wander off.
+              I'm Om, a software engineer (fresher, 2026) based in Mumbai with a B.Tech in Information
+              Technology from SGGSIE&amp;T, Nanded. I build full-stack web apps and GenAI tools:
+              NexQuery turns plain-English questions into safe, read-only SQL, and ZeroClash is an
+              appointment platform where one slot can only ever have one confirmed booking.
             </p>
             <p>
               I care about the unglamorous half: input validation, auth, read-only guards, and what
-              happens when the model returns nonsense. That's usually where a demo becomes a product.
+              happens when the model returns nonsense or five requests hit the same slot at once.
+              That's usually where a demo becomes a product.
             </p>
           </div>
 
@@ -400,7 +404,7 @@
             <div class="tl-row">
               <span class="tl-year mono">2019 — 2021</span>
               <div class="tl-body">
-                <h4>Class XII, Science</h4>
+                <h4>Class XII (HSC)</h4>
                 <p>Dr. Balasaheb Mhatre Junior College, Badlapur, Thane</p>
                 <span class="tl-meta mono">82.50%</span>
               </div>
@@ -412,13 +416,13 @@
           <p class="label label-quiet">Signals</p>
 
           <div class="signals" data-reveal>
-            <div class="signal">
+            <a class="signal signal-link" href="https://leetcode.com/u/omingle007/" target="_blank" rel="noreferrer">
               <span class="signal-num">250<span class="plus">+</span></span>
-              <span class="signal-txt">LeetCode problems solved in Java</span>
-            </div>
+              <span class="signal-txt">LeetCode problems solved in <span class="nw">Java <span class="arw" aria-hidden="true">↗</span></span></span>
+            </a>
             <div class="signal">
               <span class="signal-num">02</span>
-              <span class="signal-txt">GenAI projects built and shipped end to end</span>
+              <span class="signal-txt">Full-stack projects shipped, each with a live demo</span>
             </div>
             <div class="signal">
               <span class="signal-num">2024</span>
@@ -474,7 +478,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <span class="mono">© <span id="year">2026</span> Om Ingle</span>
-    <span class="mono">Maharashtra, IN — <span id="clock">--:--</span> IST</span>
+    <span class="mono">Mumbai, IN — <span id="clock">--:--</span> IST</span>
   </div>
   <div class="footer-art" aria-hidden="true">
     <img src="assets/img/footer-starry.webp" alt="" width="1600" height="437" loading="lazy" decoding="async" />
